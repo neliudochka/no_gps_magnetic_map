@@ -1,0 +1,19 @@
+mdd:
+src: /home/mila/work/sem_december/20261203_125204_MD-R3_#0254_RF.csv
+delimiter: ";"
+output: null
+systeminfo_filepath: "../system_info/SystemInfo_#0254.txt"
+datetime: null  # format "YYYYMMDD_HHMMSS.S"
+write_log: false
+track_max_angle: 40 #in degrees
+track_min_len: 100 # in points
+filter_type: rolling_med # const_med, rolling_med
+filt_window: 2325 # in points
+cutoff_freq: 0 #Hz, LP smoothing filter, if 0 LP is not applied
+start_x: 0
+x_step:
+end_x: -56
+start_y: 0
+y_step: -2
+end_y:
+yaw_smooth_n: 2500 #кількість точок для медіанного фільтра для yaw, МІНАМАЛЬНО 1!!
